@@ -1,19 +1,20 @@
 Welcome to the lithuanian wiki!
-Installation
+
+## Installation
 
 Use following commands via Composer in root directory of your Flarum. Istall:
 
 `composer require flarum-lang/lithuanian`
 
-Updating:
+## Updating:
 
 `composer update flarum-lang/lithuanian`
 
-Uninstall:
+## Uninstall:
 
 `composer remove flarum-lang/lithuanian`
 
-After every command follow up with:
+## After every command follow up with:
 
 `php flarum cache:clear`
 
