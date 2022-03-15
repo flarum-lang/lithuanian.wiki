@@ -1,4 +1,4 @@
-Welcome to the lithuanian wiki!
+Welcome to the Flarum Lithuanian language wiki!
 
 ## Installation
 
