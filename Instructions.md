@@ -18,4 +18,4 @@ Use following commands via Composer in root directory of your Flarum. Istall:
 
 `php flarum cache:clear`
 
-Also, don't forget to clear your browser cache with CTRL + F5
+Also, don't forget to clear your browser cache with CTRL + F5 or CTRL + SHIFT + R
